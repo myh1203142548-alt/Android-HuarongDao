@@ -1,0 +1,74 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized wooden board frame -->
+    <path
+        android:fillColor="#2A170E"
+        android:pathData="M28,22L80,22A4,4 0 0,1 84,26L84,82A4,4 0 0,1 80,86L28,86A4,4 0 0,1 24,82L24,26A4,4 0 0,1 28,22Z" />
+    <!-- Outer wood rim -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#C9933B"
+        android:strokeWidth="2.5"
+        android:pathData="M28,22L80,22A4,4 0 0,1 84,26L84,82A4,4 0 0,1 80,86L28,86A4,4 0 0,1 24,82L24,26A4,4 0 0,1 28,22Z" />
+    <!-- Bottom Exit Gate Cutout -->
+    <path
+        android:fillColor="#EBC670"
+        android:pathData="M42,83.5L66,83.5L66,87.5L42,87.5Z" />
+
+    <!-- Top-left Vertical General (Indigo) -->
+    <path
+        android:fillColor="#315175"
+        android:strokeColor="#98B7D6"
+        android:strokeWidth="1"
+        android:pathData="M29,27L39,27A1.5,1.5 0 0,1 40.5,28.5L40.5,51.5A1.5,1.5 0 0,1 39,53L29,53A1.5,1.5 0 0,1 27.5,51.5L27.5,28.5A1.5,1.5 0 0,1 29,27Z" />
+
+    <!-- Top-center 2x2 Cao Cao (Vermilion & Gold) -->
+    <path
+        android:fillColor="#BC2E28"
+        android:strokeColor="#EBC670"
+        android:strokeWidth="1.5"
+        android:pathData="M44,27L64,27A2,2 0 0,1 66,29L66,51A2,2 0 0,1 64,53L44,53A2,2 0 0,1 42,51L42,29A2,2 0 0,1 44,27Z" />
+    <!-- Decorative crown seal in Cao Cao block -->
+    <path
+        android:fillColor="#FFF6E0"
+        android:pathData="M48,36L60,36L60,38.5L48,38.5ZM52.75,33L55.25,33L55.25,47L52.75,47ZM49,41L59,41L59,43.5L49,43.5Z" />
+
+    <!-- Top-right Vertical General (Indigo) -->
+    <path
+        android:fillColor="#315175"
+        android:strokeColor="#98B7D6"
+        android:strokeWidth="1"
+        android:pathData="M69,27L79,27A1.5,1.5 0 0,1 80.5,28.5L80.5,51.5A1.5,1.5 0 0,1 79,53L69,53A1.5,1.5 0 0,1 67.5,51.5L67.5,28.5A1.5,1.5 0 0,1 69,27Z" />
+
+    <!-- Horizontal Guan Yu (Jade) -->
+    <path
+        android:fillColor="#276E56"
+        android:strokeColor="#9FD1B8"
+        android:strokeWidth="1"
+        android:pathData="M44,56L64,56A1.5,1.5 0 0,1 65.5,57.5L65.5,67.5A1.5,1.5 0 0,1 64,69L44,69A1.5,1.5 0 0,1 42.5,67.5L42.5,57.5A1.5,1.5 0 0,1 44,56Z" />
+
+    <!-- Soldiers (Boxwood) -->
+    <path
+        android:fillColor="#DDA958"
+        android:strokeColor="#F5D69B"
+        android:strokeWidth="0.8"
+        android:pathData="M29,56L39,56A1.5,1.5 0 0,1 40.5,57.5L40.5,67.5A1.5,1.5 0 0,1 39,69L29,69A1.5,1.5 0 0,1 27.5,67.5L27.5,57.5A1.5,1.5 0 0,1 29,56Z" />
+    <path
+        android:fillColor="#DDA958"
+        android:strokeColor="#F5D69B"
+        android:strokeWidth="0.8"
+        android:pathData="M69,56L79,56A1.5,1.5 0 0,1 80.5,57.5L80.5,67.5A1.5,1.5 0 0,1 79,69L69,69A1.5,1.5 0 0,1 67.5,67.5L67.5,57.5A1.5,1.5 0 0,1 69,56Z" />
+    <path
+        android:fillColor="#DDA958"
+        android:strokeColor="#F5D69B"
+        android:strokeWidth="0.8"
+        android:pathData="M29,71L39,71A1.5,1.5 0 0,1 40.5,72.5L40.5,80.5A1.5,1.5 0 0,1 39,82L29,82A1.5,1.5 0 0,1 27.5,80.5L27.5,72.5A1.5,1.5 0 0,1 29,71Z" />
+    <path
+        android:fillColor="#DDA958"
+        android:strokeColor="#F5D69B"
+        android:strokeWidth="0.8"
+        android:pathData="M69,71L79,71A1.5,1.5 0 0,1 80.5,72.5L80.5,80.5A1.5,1.5 0 0,1 79,82L69,82A1.5,1.5 0 0,1 67.5,80.5L67.5,72.5A1.5,1.5 0 0,1 69,71Z" />
+</vector>
